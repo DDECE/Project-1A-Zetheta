@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce HTTPE & Chocolate Marketplace",
+  "description": "Rasberry Chocolates marketplace featuring authentic European confectionery, direct Brand Outlet with alphabetical brand directories, comprehensive Help & Support FAQs, and distributed transaction processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
